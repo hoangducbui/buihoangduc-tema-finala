@@ -6,10 +6,6 @@
    - Console logs for important steps
    - Graceful UI error handling
 */
-const charStatus = document.getElementById("charStatus");
-const charSpecies = document.getElementById("charSpecies");
-const charGender = document.getElementById("charGender");
-const charLocation = document.getElementById("charLocation");
 
 (() => {
   "use strict";

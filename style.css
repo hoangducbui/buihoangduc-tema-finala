@@ -212,3 +212,15 @@ button#randomBtn:focus-visible {
     justify-content: stretch;
   }
 }
+.character__info {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.character__info strong {
+  color: rgba(231, 234, 243, 0.9);
+}
