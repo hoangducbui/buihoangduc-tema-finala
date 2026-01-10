@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rick and Morty Character Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <!-- Container Card -->
+      <section class="card" aria-label="Character dashboard">
+        <header class="card__header">
+          <h1 class="card__title">Character Dashboard</h1>
+        </header>
+
+        <!-- Search -->
+        <div class="card__controls" role="search">
+          <label for="searchInput">Search by name</label>
+          <input
+            id="searchInput"
+            name="search"
+            type="search"
+            placeholder="e.g., Rick Sanchez"
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- Character Display -->
+        <div class="card__content" aria-live="polite">
+          <!-- Image Placeholder -->
+          <figure class="character">
+            <img
+              class="character__image"
+              src=""
+              alt="Character image will appear here"
+              width="320"
+              height="320"
+            />
+            <figcaption class="character__meta">
+              <!-- Character Name -->
+              <h2 class="character__name">Character Name</h2>
+              <ul id="characterInfo">
+                <li><strong>Status:</strong> <span id="charStatus">-</span></li>
+                <li><strong>Species:</strong> <span id="charSpecies">-</span></li>
+                <li><strong>Gender:</strong> <span id="charGender">-</span></li>
+                <li><strong>Location:</strong> <span id="charLocation">-</span></li>
+              </ul>
+
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Actions -->
+        <footer class="card__footer">
+          <!-- Random Character Button -->
+          <button type="button" id="randomBtn">Load Random Character</button>
+        </footer>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

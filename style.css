@@ -1,0 +1,214 @@
+/* =========================
+   Base / Reset
+   ========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+  background: #0b1020;
+  color: #e7eaf3;
+}
+
+/* =========================
+   Layout
+   ========================= */
+main {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  display: grid;
+  gap: 16px;
+}
+
+.card__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card__title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* =========================
+   Controls (Search)
+   ========================= */
+.card__controls {
+  display: grid;
+  gap: 8px;
+}
+
+.card__controls label {
+  font-size: 0.9rem;
+  color: rgba(231, 234, 243, 0.85);
+}
+
+.card__controls input[type="search"] {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.25);
+  color: inherit;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease,
+    background 180ms ease;
+}
+
+.card__controls input[type="search"]::placeholder {
+  color: rgba(231, 234, 243, 0.55);
+}
+
+.card__controls input[type="search"]:focus {
+  border-color: rgba(120, 190, 255, 0.7);
+  box-shadow: 0 0 0 4px rgba(120, 190, 255, 0.18);
+  background: rgba(0, 0, 0, 0.32);
+}
+
+/* =========================
+   Character Block
+   ========================= */
+.card__content {
+  display: grid;
+}
+
+.character {
+  margin: 0;
+  display: grid;
+  gap: 14px;
+  align-items: center;
+}
+
+.character__image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  object-fit: cover;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.character__meta {
+  margin: 0;
+}
+
+.character__name {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+/* =========================
+   Footer / Button
+   ========================= */
+.card__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+button#randomBtn {
+  appearance: none;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #0b1020;
+  background: linear-gradient(135deg, #7bdcff, #a2ffcb);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 120ms ease, filter 120ms ease, box-shadow 120ms ease;
+}
+
+button#randomBtn:hover {
+  filter: brightness(1.02);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.32);
+}
+
+button#randomBtn:active {
+  transform: translateY(1px);
+}
+
+button#randomBtn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(120, 190, 255, 0.22),
+    0 14px 30px rgba(0, 0, 0, 0.32);
+}
+
+/* =========================
+   Responsive Enhancements
+   ========================= */
+@media (min-width: 640px) {
+  .card {
+    padding: 22px;
+    gap: 18px;
+  }
+
+  .character {
+    grid-template-columns: 180px 1fr;
+    gap: 16px;
+  }
+
+  .character__image {
+    width: 180px;
+    justify-self: start;
+  }
+
+  .character__name {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  main {
+    padding: 16px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  button#randomBtn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .card__footer {
+    justify-content: stretch;
+  }
+}
