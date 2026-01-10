@@ -95,9 +95,9 @@
         : "Character image";
     }
     if (statusEl) statusEl.textContent = character?.status ?? "-";
-  if (speciesEl) speciesEl.textContent = character?.species ?? "-";
-  if (genderEl) genderEl.textContent = character?.gender ?? "-";
-  if (locationEl) locationEl.textContent = character?.location?.name ?? "-";
+    if (speciesEl) speciesEl.textContent = character?.species ?? "-";
+    if (genderEl) genderEl.textContent = character?.gender ?? "-";
+    if (locationEl) locationEl.textContent = character?.location?.name ?? "-";
 
 
     // Announce update for screen readers (aria-live is on .card__content)
