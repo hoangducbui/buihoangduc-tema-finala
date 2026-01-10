@@ -27,6 +27,7 @@ Endpoints used:
 1. Clone the repository
 2. Open the project folder in Visual Studio Code
 3. Open `index.html` in a browser or use Live Server extension
+The application uses the public Rick and Morty API
 
 ## Notes
 This project was developed for educational purposes as part of a university assignment.
